@@ -84,4 +84,4 @@ Access the chatbot at [`http://localhost:8501`](http://localhost:8501).
 
 If you are using DockerHub, you can access the chatbot at [`http://localhost:8501`](http://localhost:8501).
 
-
+[streamlit-main-2026-05-31-22-10-31.webm](https://github.com/user-attachments/assets/62a1b1c0-6cd3-4e09-8f3a-3361c7ae7b1f)
